@@ -1,0 +1,9 @@
+{
+    "name": "paper-trader",
+    "private": true,
+    "workspaces": ["apps/*", "prisma"],
+    "engines": {
+      "node": ">=20"
+    }
+  }
+  
